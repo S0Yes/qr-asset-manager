@@ -1,0 +1,7 @@
+{
+  "name": "Smart Asset QR Manager",
+  "description": "ระบบจัดการครุภัณฑ์ครบวงจร สร้างและสแกน QR code เพื่อติดตามทรัพย์สิน และใช้ Gemini AI ช่วยกรอกข้อมูลอัตโนมัติจากรูปถ่าย",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
